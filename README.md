@@ -1,6 +1,6 @@
 # Fariha — My Forever Love ❤️
 
-A complete, static birthday gift from Muneeb to Fariha for 19 October 2026. The approved porcelain, baby pink, blush rose, champagne and cherry red palette is preserved.
+A complete, static birthday gift from Muneeb to Fariha for 6 December 2026. The approved porcelain, baby pink, blush rose, champagne and cherry red palette is preserved.
 
 ## Open and publish
 Open index.html directly, or serve this folder with any static web server. No installation, build, framework, backend or third-party assets are required. The files at the repository root are ready for GitHub Pages.
