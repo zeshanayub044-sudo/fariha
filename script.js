@@ -3,7 +3,7 @@ const birthdayConfig = {
   "birthdayGirl": "Fariha",
   "boyfriend": "Muneeb",
   "fatherName": "Zaib",
-  "birthdayDate": "2026-10-19",
+  "birthdayDate": "2026-12-06",
   "timeZone": "Asia/Karachi",
   "theme": "existing-luxury-pink",
   "primaryPink": "#F3A7BF",
